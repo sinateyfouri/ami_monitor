@@ -229,7 +229,7 @@ def extract_recording_path(userfield: str) -> str:
     return m.group(1) if m else ""
 
 
-# ------------------ هندلر رویدادهای AMI ------------------
+# ------------------ AMI Events Handlerr ------------------
 
 def handle_event(ev, manager):
     """
